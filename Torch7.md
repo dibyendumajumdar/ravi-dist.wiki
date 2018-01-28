@@ -12,3 +12,5 @@ Following doesn't work:
 ```
 cmake .. -DCMAKE_TOOLCHAIN_FILE=C:/work/vcpkg/scripts/buildsystems/vcpkg.cmake -DCMAKE_BUILD_TYPE=Debug -DLUA=/Software/ravi/bin/ravi.exe -DLUALIB=/Software/ravi/lib/libravinojit.dll -DLUA_BINDIR=/Software/ravi/bin -DLUA_INCDIR=/Software/ravi/include/ravi -DLUA_LIBDIR=/Software/ravi/bin -DLUADIR=/Software/ravi/lua -DLIBDIR=/Software/ravi/lib -DCMAKE_INSTALL_PREFIX=/Sofware/torch7 
 ```
+
+See https://raw.githubusercontent.com/torch/distro/master/CMakeLists.txt
